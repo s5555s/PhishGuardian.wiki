@@ -2,7 +2,7 @@
 ## AI
 ### 논문 기반 기능
 > URL을 각 부분으로 나눠서 각 부분에 맞는 처리 방법을 통해 전처리를 실시해서 기계학습으로 판별
-> 현재 창을 예시로 할 경우 https://github.com/s5555s/PhishGuardian/wiki/에서 각 부분을 나누면
+> 현재 창을 예시로 할 경우 "https://github.com/s5555s/PhishGuardian/wiki/"에서 각 부분을 나누면
 > github, com, s5555s, PhishGuardian, wiki
 > 프로토콜 제외한 URL의 부분을 잡아서 제시한 방식대로 전처리 해서 학습한다.
 ### html 기반 기능
