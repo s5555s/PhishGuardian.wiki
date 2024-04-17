@@ -16,6 +16,15 @@
 > python request나 각종 기능 통해서 html을 받고, html내의 태그와 각 내용을 전처리해서 학습한다.
 # server
 > 사용자 상호작용을 위한 서버 부분
+>
+>### Week2 Development
+> figma를 이용하여 PhishGuardian 사이트를 디자인하였다.
+> 
+> 검색창을 클릭하면 최근 검색 목록이 나온다.
+>
+> 검색창에 주소를 입력하여 flask에서 서버에 대해 알아보고 있다.
+>
+> 추후 flask를 이용하여 서버를 구축할 예정이다.
 ## Conventions
 ### Commit Conventions
 > 기본 commit 메세지 형태를 사용할 것이라
@@ -47,11 +56,3 @@
 > 
 > 그 외 언어를 추가할 경우나 추가 규칙이 필요할 경우 추후 추가할 예정이다.
 
-### Week2 Development
-> figma를 이용하여 PhishGuardian 사이트를 디자인하였다.
-> 
-> 검색창을 클릭하면 최근 검색 목록이 나온다.
->
-> 검색창에 주소를 입력하여 flask에서 서버에 대해 알아보고 있다.
->
-> 추후 flask를 이용하여 서버를 구축할 예정이다.
