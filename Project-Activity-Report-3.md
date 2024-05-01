@@ -1,23 +1,39 @@
 # 3주차
 ## AI
 ### 논문 기반 기능
-> URL을 각 부분으로 나눠서 각 부분에 맞는 처리 방법을 통해 전처리를 실시해서 기계학습으로 판별한다. 
-> 
-> 현재 창을 예시로 할 경우
-> 
-> `https://github.com/s5555s/PhishGuardian/wiki/`
-> 
-> 위 링크에서 각 부분을 나누면 아래와 같다.
+> URL을 각 부분으로 나눠서 각 부분에 맞는 처리 방법을 통해 전처리를 실시해서 기계학습으로 판별한다.\
+> 현재 창을 예시로 할 경우\
+> `https://github.com/s5555s/PhishGuardian/wiki/`\
+> 위 링크에서 각 부분을 나누면 아래와 같다.\
 > 
 > github, com, s5555s, PhishGuardian, wiki
 > 
 > 프로토콜 제외한 URL의 부분을 잡아서 제시한 방식대로 전처리 해서 학습한다.
 ### html 기반 기능
 > python request나 각종 기능 통해서 html을 받고, html내의 태그와 각 내용을 전처리해서 학습한다.
+>
+### 주요 파일 설명
+> [normal 1M.csv](https://github.com/s5555s/PhishGuardian/blob/AI/normal%201M.csv)
+>> ![image](https://github.com/s5555s/PhishGuardian/assets/91522318/fb7fb30c-fa28-49fc-bcfd-d748268b045a)\
+>> Akamai(https://www.akamai.com/)에서 제공하는 Alexa Traffic Rank를 기준으로 하는 1M개의 도메인과 각 랭크, 확인 날짜가 적힌 파일에서 도메인만을 업로드한 파일이다.\
+>> 원본 파일 다운로드 경로 : https://www.akamai.com/ko/security-research/akarank
+### Week2 Development
+> get_data.py : normal 1M.csv를 사용해서 학습에 사용할 데이터(normal_data.csv) 준비하기 위한 프로그램
+>> request의 결과물들을 담는다.
+>> 형태와 설명은 다음과 같다.
+>> 'Domain' : normal 1M.csv에 있는 도메인\
+>> 'URL': 도메인 앞에 프로토콜과 서브 도메인을 입력해서 만든 원본URL\
+>> 'HTML' : requests.get(이하 request)한 content를 encoding에 맞춰서 decode한 HTML값\
+>> 'Headers' : request시 헤더들\
+>> 'URL_Destination' : request를 통해 최종적으로 도달하는 URL(redirection 결과)\
+>> 'History' : request시 최종 도달하는 URL까지 걸린 횟수(redirection 횟수)\
+>> 'Encoding': request시 HTML을 content값으로 encode한 방식\
+>> 'Elapsed_Time' : request시 응답을 받은 시간\
+>> 'Request' : request시 존재한 요소들(헤더, 쿠키, 등등)
 # server
 > 사용자 상호작용을 위한 서버 부분
 >
->### Week2 Development
+### Week2 Development
 > figma를 이용하여 PhishGuardian 사이트를 디자인하였다.
 > 
 > 검색창을 클릭하면 최근 검색 목록이 나온다.
@@ -50,9 +66,7 @@
 > body는 가능한 자세하게 작성
 > 
 > footer는 필요한 경우 추가로 규칙 작성할 예정
-
 ### Coding Conventions
 > python으로 이루어진 코드는 [PEP 8](https://peps.python.org/pep-0008/)을 기본으로 클래스, 함수, 실행 명령어 순으로 작성한다.
 > 
 > 그 외 언어를 추가할 경우나 추가 규칙이 필요할 경우 추후 추가할 예정이다.
-
