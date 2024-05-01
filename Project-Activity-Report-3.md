@@ -41,6 +41,14 @@
 > 검색창에 주소를 입력하여 flask에서 서버에 대해 알아보고 있다.
 >
 > 추후 flask를 이용하여 서버를 구축할 예정이다.
+>
+### Week3 Development
+> 구글 코랩에서 flask 서버를 구동하였다.
+> 
+> 참고한 사이트는 아래와 같다.
+>
+> https://velog.io/@e_juhee/python-Flask
+>
 ## Conventions
 ### Commit Conventions
 > 기본 commit 메세지 형태를 사용할 것이라
