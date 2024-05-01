@@ -17,7 +17,7 @@
 >> ![image](https://github.com/s5555s/PhishGuardian/assets/91522318/fb7fb30c-fa28-49fc-bcfd-d748268b045a)\
 >> Akamai(https://www.akamai.com/)에서 제공하는 Alexa Traffic Rank를 기준으로 하는 1M개의 도메인과 각 랭크, 확인 날짜가 적힌 파일에서 도메인만을 업로드한 파일이다.\
 >> 원본 파일 다운로드 경로 : https://www.akamai.com/ko/security-research/akarank
-### Week2 Development
+### Week3 Development
 > get_data.py : normal 1M.csv를 사용해서 학습에 사용할 데이터(normal_data.csv) 준비하기 위한 프로그램
 >> request의 결과물들을 담는다.
 >> 형태와 설명은 다음과 같다.
