@@ -53,6 +53,14 @@
 >
 > https://velog.io/@e_juhee/python-Flask
 >
+### Week4 Development
+> 중간 과제 발표를 준비하였다.
+> 
+> 중간 보고서를 준비하였다. 
+>
+> Figma를 이용하여 웹 페이지를 작성하였다. 
+> https://velog.io/@e_juhee/python-Flask
+>
 ## Conventions
 ### Commit Conventions
 > 기본 commit 메세지 형태를 사용할 것이라
