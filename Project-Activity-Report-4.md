@@ -59,7 +59,6 @@
 > 중간 보고서를 준비하였다. 
 >
 > Figma를 이용하여 웹 페이지를 작성하였다. 
-> https://velog.io/@e_juhee/python-Flask
 >
 ## Conventions
 ### Commit Conventions
