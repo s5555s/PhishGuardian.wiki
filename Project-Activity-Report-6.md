@@ -92,8 +92,14 @@
 ### Week5 Development
 > Figma를 이용하여 html 페이지 개발하는 방법을 연구하였다. 
 > 
-> 피그마에서 리액트로 변환하여 수정하는 방법을 고려하고 있다. 
+> 피그마에서 리액트로 도구를 변경하는 방법을 고려하고 있다. 
 >
+### Week 6 Development
+> React를 이용하여 Main.js와 Result.js 파일을 생성하였다.
+> 기존 작업물에 있었던 기능 대부분 구현 완료
+> 페이지 간 이동 기능 작성중
+> 이의 신청 폼 기능 작성중
+> index.js에서 실행 가능하다.
 ## Conventions
 ### Commit Conventions
 > 기본 commit 메세지 형태를 사용할 것이라
