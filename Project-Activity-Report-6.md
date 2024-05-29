@@ -1,4 +1,4 @@
-# 5주차
+# 6주차
 ## AI
 ### 논문 기반 기능
 > URL을 각 부분으로 나눠서 각 부분에 맞는 처리 방법을 통해 전처리를 실시해서 기계학습으로 판별한다.\
@@ -48,6 +48,8 @@
 > special_character : 특수문자 8종 각각의 수
 > consecutive_character_repeat : 같은 철자 반복 등으로 브랜드 이름과 유사한 주소를 사용했는가
 > global_rank_check : 웹 사이트가 글로벌 rank 1,000,000 개 안에 들어가는지와 글로벌 rank 각각```
+### html feature
+> 무의미할 수 있는 태그나 주석에서도 패턴이 있을 수 있다 생각하여 전체 html로 최대 길이를 정해 자르거나 채워서 길이를 맞춰 사용
 ### Week6 Development
 > get_data.py : normal 1M.csv를 사용해서 학습에 사용할 데이터(normal_data.csv) 준비하기 위한 프로그램
 >> request의 결과물들을 담는다.
