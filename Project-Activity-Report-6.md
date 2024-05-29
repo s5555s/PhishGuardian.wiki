@@ -21,7 +21,34 @@
 > [abnormal.csv](https://github.com/s5555s/PhishGuardian/blob/AI/abnormal.csv)
 >> ![image](https://github.com/s5555s/PhishGuardian/assets/91522318/3a66a719-292a-4627-9a5c-f566b08961a1)\
 >> PhishTank에서 제공하는 피싱 URL 목록으로 유효한 기준은 2024년 5월 8일 기준이다.
-### Week3 Development
+### URL feature
+> ```raw_word_count : 특수 문자 기준으로 나눴을 때 단어의 수
+> brand_check_for_domain : 단어 안에 알려진 브랜드인가
+> average_word_length : 평균 단어 길이
+> longest_word_length : 가장 긴 단어 길이
+> shortest_word_length : 가장 짧은 단어 길이
+> standard_deviation : 단어 길이의 표준편차
+> adjacent_word_count : WDM module 사용시 인접한 단어 수
+> average_adjacent_word_lengt : 인접한 단어의 평균 길이
+> separated_word_count : 인접한 단어까지 다 분리했을 때 전체 단어 수
+> keyword_count : 키워드에 해당하는 단어 수
+> brand_name_count : 알려진 브랜드 수
+> similar_brand_name_count : 알려진 브랜드와 유사한 단어 수
+> random_word_count : 의미 없는 무작위 단어 수
+> target_brand_name_count : 타겟 브랜드 수
+> target_keyword_count : 타겟 키워드 수
+> other_words_count : 그 어디에도 포함되지 않는 단어 수
+> digit_count : 도메인, 서브도메인, 경로 각각의 자릿수
+> subdomain_count : 서브 도메인 수
+> random_domain : 사전적 단어가 아닌 도메인 여부
+> length : 전체 길이
+> known_tld : 유명한 TLD를 사용중인가
+> www_com : www, com 각각이 존재하는가
+> punny_code : punny 코드 사용 여부
+> special_character : 특수문자 8종 각각의 수
+> consecutive_character_repeat : 같은 철자 반복 등으로 브랜드 이름과 유사한 주소를 사용했는가
+> global_rank_check : 웹 사이트가 글로벌 rank 1,000,000 개 안에 들어가는지와 글로벌 rank 각각```
+### Week6 Development
 > get_data.py : normal 1M.csv를 사용해서 학습에 사용할 데이터(normal_data.csv) 준비하기 위한 프로그램
 >> request의 결과물들을 담는다.
 >> 형태와 설명은 다음과 같다.
