@@ -33,6 +33,7 @@
 > separated_word_count : 인접한 단어까지 다 분리했을 때 전체 단어 수
 > keyword_count : 키워드에 해당하는 단어 수
 > brand_name_count : 알려진 브랜드 수
+> similar_keyword_count : 키워드와 유사한 단어 수
 > similar_brand_name_count : 알려진 브랜드와 유사한 단어 수
 > random_word_count : 의미 없는 무작위 단어 수
 > target_brand_name_count : 타겟 브랜드 수
@@ -50,7 +51,7 @@
 > global_rank_check : 웹 사이트가 글로벌 rank 1,000,000 개 안에 들어가는지와 글로벌 rank 각각```
 ### html feature
 > 무의미할 수 있는 태그나 주석에서도 패턴이 있을 수 있다 생각하여 전체 html로 최대 길이를 정해 자르거나 채워서 길이를 맞춰 사용
-### Week6 Development
+### Development
 > get_data.py : normal 1M.csv를 사용해서 학습에 사용할 데이터(normal_data.csv) 준비하기 위한 프로그램
 >> request의 결과물들을 담는다.
 >> 형태와 설명은 다음과 같다.
